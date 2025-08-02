@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin - AUTO LASTWAR</title>
+  <style>
+    body { background-color: #f0f9ff; font-family: Arial; padding: 30px; color: #333; }
+    h1 { color: #0077cc; }
+    form { max-width: 700px; margin: auto; background: white; padding: 20px; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+    textarea, input { width: 100%; margin-bottom: 20px; padding: 10px; font-size: 16px; }
+    button { background-color: #0077cc; color: white; padding: 10px 20px; border: none; border-radius: 6px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <h1>Trang quản trị - AUTO LASTWAR</h1>
+  <form method="POST">
+    <label>Link video YouTube (dạng embed):</label>
+    <input type="text" name="video_url" value="{{ video_url }}">
+
+    <label>Hướng dẫn sử dụng:</label>
+    <textarea name="instructions" rows="6">{{ instructions }}</textarea>
+
+    <label>Thông tin liên hệ:</label>
+    <textarea name="contact" rows="4">{{ contact }}</textarea>
+
+    <button type="submit">💾 Lưu thay đổi</button>
+  </form>
+</body>
+</html>
